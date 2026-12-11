@@ -1,13 +1,14 @@
 # Hi, I'm Jama Abdi Jama 👋
 
-I build software that helps organisations keep track of their money and their work:
+I build SaaS products: secure, multi-tenant web apps that help organisations run their work and keep track of their money.
 
-- **[NGOsoftware](https://ngosoftware.app)** – a portal for NGOs to run their programmes, donors and finances in one place.
-- **RA Reconciliation** – checks Medicaid remittance advice for home care agencies, every claim line to the cent.
+**What I work with:** `Node.js` · `Python` · `PostgreSQL` · `React` · `TypeScript` · `FastAPI` · `Fastify` · `Cloudflare` · `GitHub Actions` · `Playwright`
 
----
+## Products
 
-### NGOsoftware
+### [NGOsoftware](https://ngosoftware.app)
+
+*A portal for NGOs to run their programmes, donors and finances in one place.*
 
 Any NGO can have its own portal on NGOsoftware, with its own name, logo, users and reports.
 
@@ -28,7 +29,7 @@ More: [ngosoftware-overview](https://github.com/jama-bey/ngosoftware-overview)
 
 ### RA Reconciliation
 
-Reconciles Medicaid remittance advice (RA) for home care agencies.
+*Reconciles Medicaid remittance advice (RA) for home care agencies, every claim line to the cent.*
 
 - **Reads the payer's RA PDFs** and checks every claim line ties out to the payment, to the cent
 - **Sorts each line** – paid, denied, adjusted, taken back or suspended, with reason codes in plain words
@@ -42,9 +43,7 @@ Security: MFA sign-in, encrypted member IDs, no patient names stored, append-onl
 
 More: [ra-reconciliation-overview](https://github.com/jama-bey/ra-reconciliation-overview)
 
----
-
-### Find me
+## Find me
 
 - 🌐 [ngosoftware.app](https://ngosoftware.app)
 - 📧 jamaabdi188@gmail.com
